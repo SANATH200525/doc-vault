@@ -1,0 +1,59 @@
+/* Basic Page Setup */
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f4f9; 
+    margin: 0; 
+    padding: 20px; 
+}
+
+.container { 
+    max-width: 600px; 
+    margin: auto; 
+    background: white; 
+    padding: 30px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+
+h2 { 
+    text-align: center; 
+    color: #333; 
+}
+
+/* Inputs and Buttons */
+input, button { 
+    width: 100%; 
+    padding: 10px; 
+    margin: 10px 0; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+    box-sizing: border-box; 
+}
+
+button { 
+    background-color: #28a745; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: background-color 0.2s;
+}
+
+button:hover { background-color: #218838; }
+
+/* Specialty Buttons */
+.danger-btn { background-color: #dc3545; width: auto; padding: 5px 10px; margin-left: 10px; }
+.danger-btn:hover { background-color: #c82333; }
+
+.download-btn { background-color: #007bff; width: auto; padding: 5px 10px; }
+.download-btn:hover { background-color: #0069d9; }
+
+.logout-btn { background-color: #6c757d; margin-top: 20px; }
+.logout-btn:hover { background-color: #5a6268; }
+
+/* Layout Helpers */
+.upload-box { background: #f9f9f9; padding: 15px; border-radius: 4px; margin-bottom: 20px; }
+.file-item { display: flex; justify-content: space-between; align-items: center; padding: 12px; border-bottom: 1px solid #eee; }
+.file-actions { display: flex; gap: 10px; }
+.error-text { color: red; text-align: center; font-weight: bold; }
+.hidden { display: none !important; }

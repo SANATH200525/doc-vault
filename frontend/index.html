@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- LOGIN SECTION -->
+    <div id="login-section">
+        <h2>Login to Vault</h2>
+        <input type="text" id="login-username" placeholder="Username">
+        <input type="password" id="login-password" placeholder="Password">
+        <button onclick="login()">Log In</button>
+        <p id="login-msg" class="error-text"></p>
+        
+        <p style="text-align: center; margin-top: 15px;">
+            Don't have an account? <a href="#" onclick="showSignUp()" style="color: #007bff; text-decoration: none;">Sign Up here</a>
+        </p>
+    </div>
+
+    <!-- SIGN UP SECTION (Hidden by default) -->
+    <div id="signup-section" class="hidden">
+        <h2>Create an Account</h2>
+        <input type="text" id="signup-username" placeholder="Choose a Username">
+        <input type="email" id="signup-email" placeholder="Enter your Email">
+        <input type="password" id="signup-password" placeholder="Create a Password">
+        <button onclick="signup()">Sign Up</button>
+        <p id="signup-msg" class="error-text"></p>
+        
+        <p style="text-align: center; margin-top: 15px;">
+            Already have an account? <a href="#" onclick="showLogin()" style="color: #007bff; text-decoration: none;">Log In here</a>
+        </p>
+    </div>
+
+    <!-- VAULT SECTION (Hidden until logged in) -->
+    <div id="vault-section" class="hidden">
+        <h2 id="welcome-msg">Your Secure Vault</h2>
+        
+        <div class="upload-box">
+            <input type="file" id="fileInput">
+            <button onclick="uploadFile()">Upload File</button>
+        </div>
+
+        <h3>Your Files</h3>
+        <div id="file-list"></div>
+        
+        <button onclick="logout()" class="logout-btn">Log Out</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

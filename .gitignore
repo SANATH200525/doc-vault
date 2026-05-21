@@ -1,0 +1,44 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+# Database files
+*.db
+vault.db
+
+# Uploads
+uploads/
+
+# Environment variables
+.env
+.env.*
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Testing/cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# FastAPI/Backend secrets
+*.pem
+*.key
